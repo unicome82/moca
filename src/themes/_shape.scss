@@ -213,6 +213,10 @@ $theme-palette: (
 .app-shell[data-theme="shape"] {
   @include theme-colors($theme-palette);
   --liar-accent: #{map.get($shape-deck-colors, liar)};
+  // The settings popup takes the page's own cream, not the card green.
+  .popup {
+    background: var(--ui-bg);
+  }
   @each $deck, $color in $shape-deck-front-colors {
     .draw-#{$deck} {
       .card-front-symbol {
