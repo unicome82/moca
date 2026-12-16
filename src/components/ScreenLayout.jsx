@@ -2,7 +2,7 @@ import { assetUrl } from "../utils/assetUrl.js";
 import GoogleIcon from "./GoogleIcon.jsx";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { enabledLocales, localeOptions, themeOptions } from "../config/appConfig.js";
+import { enabledLocales, localeOptions, pickableThemeOptions } from "../config/appConfig.js";
 
 const pickableLocales = localeOptions.filter(({ id }) => enabledLocales.includes(id));
 
@@ -343,26 +343,28 @@ export default function ScreenLayout({
                     </button>
                   </header>
                   <div className="popup-inner">
-                    <div className="settings-group">
-                      <h4>{t("common.theme")}</h4>
-                      <div className="theme-options">
-                        {themeOptions.map((option) => (
-                          <button
-                            key={option.id}
-                            className={`btn theme-option theme-option-${option.id} ${theme === option.id ? "selected" : ""}`}
-                            onClick={() => {
-                              if (option.id === theme) return;
-                              setSettingsOpen(false);
-                              onThemeChange(option.id);
-                            }}
-                            aria-pressed={theme === option.id}
-                          >
-                            <GoogleIcon name={option.icon} size={20} />
-                            {option.label}
-                          </button>
-                        ))}
+                    {pickableThemeOptions.length > 1 && (
+                      <div className="settings-group">
+                        <h4>{t("common.theme")}</h4>
+                        <div className="theme-options">
+                          {pickableThemeOptions.map((option) => (
+                            <button
+                              key={option.id}
+                              className={`btn theme-option theme-option-${option.id} ${theme === option.id ? "selected" : ""}`}
+                              onClick={() => {
+                                if (option.id === theme) return;
+                                setSettingsOpen(false);
+                                onThemeChange(option.id);
+                              }}
+                              aria-pressed={theme === option.id}
+                            >
+                              <GoogleIcon name={option.icon} size={20} />
+                              {option.label}
+                            </button>
+                          ))}
+                        </div>
                       </div>
-                    </div>
+                    )}
                     {pickableLocales.length > 1 && (
                       <div className="settings-group">
                         <h4>{t("common.language")}</h4>

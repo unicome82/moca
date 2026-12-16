@@ -49,7 +49,12 @@ export const enabledLocales = ["ko", "en", "ja", "zh-TW"];
 // only people who choose it in settings see it.
 export const autoDetectLocales = ["ko"];
 
-export const themes = themeOptions.map(({ id }) => id);
+// Themes a user can get. The others stay in the code for later skins; with
+// only one theme the settings hide the theme picker, and a saved theme that
+// is not listed here falls back to the default.
+export const enabledThemes = ["shape"];
+export const pickableThemeOptions = themeOptions.filter(({ id }) => enabledThemes.includes(id));
+export const themes = pickableThemeOptions.map(({ id }) => id);
 
 export const storageKeys = {
   liarSession: "random-card-liar-session",
