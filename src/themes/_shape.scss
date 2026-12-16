@@ -3,9 +3,9 @@
 @use "sass:map";
 $color-shape-bg: #202624;
 // One color per deck, in the order of the four shapes (M, circle, pac-man, triangle).
-$color-shape-icebreak: #11878d;
-$color-shape-solution: #e34c83;
-$color-shape-balance: #f6d73f;
+$color-shape-icebreak: #18a0a6;
+$color-shape-solution: #e4558a;
+$color-shape-balance: #f0cb45;
 $color-shape-liar: #f26051;
 // Lemon fades on the light card front, so its deck symbol is deepened there.
 $color-shape-balance-on-light: #d9b200;
@@ -19,7 +19,8 @@ $shape-deck-front-colors: map.merge($shape-deck-colors, (balance: $color-shape-b
 $theme-palette: (
   bg: #f5f1e8,
   text: #242822,
-  primary: $color-shape-icebreak,
+  // The lighter teal is too faint behind button text on the cream page.
+  primary: #11878d,
   card: #dadfcf,
 );
 
