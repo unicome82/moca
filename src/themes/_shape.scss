@@ -2,29 +2,30 @@
 @use "../styles/mixins" as *;
 @use "sass:map";
 $color-shape-bg: #202624;
-$color-shape-orange: #c46428;
-$color-shape-pink: #5167a2;
-$color-shape-purple: #60693a;
-$color-shape-gold: #e8e2c5;
-// Cream disappears on the light card front, so its deck symbol uses dark green there.
-$color-shape-gold-on-light: #2e3118;
+// One color per deck, in the order of the four shapes (M, circle, pac-man, triangle).
+$color-shape-icebreak: #11878d;
+$color-shape-solution: #e34c83;
+$color-shape-balance: #f6d73f;
+$color-shape-liar: #f26051;
+// Lemon fades on the light card front, so its deck symbol is deepened there.
+$color-shape-balance-on-light: #d9b200;
 $shape-deck-colors: (
-  icebreak: $color-shape-orange,
-  solution: $color-shape-pink,
-  balance: $color-shape-purple,
-  liar: $color-shape-gold,
+  icebreak: $color-shape-icebreak,
+  solution: $color-shape-solution,
+  balance: $color-shape-balance,
+  liar: $color-shape-liar,
 );
-$shape-deck-front-colors: map.merge($shape-deck-colors, (liar: $color-shape-gold-on-light));
+$shape-deck-front-colors: map.merge($shape-deck-colors, (balance: $color-shape-balance-on-light));
 $theme-palette: (
   bg: #f5f1e8,
   text: #242822,
-  primary: $color-shape-orange,
+  primary: $color-shape-icebreak,
   card: #dadfcf,
 );
 
 @mixin shape-colors-and-masks {
   &:nth-child(1) {
-    color: $color-shape-orange;
+    color: $color-shape-icebreak;
     --flip-delay: 0.4s;
     &::before {
       -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cpath%20d%3D%22M0%20100V0L50%2050L100%200V100Z%22%2F%3E%3C%2Fsvg%3E")
@@ -34,7 +35,7 @@ $theme-palette: (
     }
   }
   &:nth-child(2) {
-    color: $color-shape-pink;
+    color: $color-shape-solution;
     --flip-delay: 1.3s;
     &::before {
       -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2250%22%2F%3E%3C%2Fsvg%3E")
@@ -44,7 +45,7 @@ $theme-palette: (
     }
   }
   &:nth-child(3) {
-    color: $color-shape-purple;
+    color: $color-shape-balance;
     --flip-delay: 2.2s;
     &::before {
       -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cpath%20d%3D%22M85.355%2014.645A50%2050%200%201%200%2085.355%2085.355L50%2050Z%22%2F%3E%3C%2Fsvg%3E")
@@ -54,7 +55,7 @@ $theme-palette: (
     }
   }
   &:nth-child(4) {
-    color: $color-shape-gold;
+    color: $color-shape-liar;
     --flip-delay: 3.1s;
     &::before {
       -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cpath%20d%3D%22M50%200L100%20100H0Z%22%2F%3E%3C%2Fsvg%3E")
