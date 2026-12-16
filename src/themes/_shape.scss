@@ -2,16 +2,19 @@
 @use "../styles/mixins" as *;
 @use "sass:map";
 $color-shape-bg: #202624;
-$color-shape-orange: #ef683e;
-$color-shape-pink: #e75aa4;
-$color-shape-purple: #a66be0;
-$color-shape-gold: #f4a331;
+$color-shape-orange: #c46428;
+$color-shape-pink: #5167a2;
+$color-shape-purple: #60693a;
+$color-shape-gold: #e8e2c5;
+// Cream disappears on the light card front, so its deck symbol uses dark green there.
+$color-shape-gold-on-light: #2e3118;
 $shape-deck-colors: (
   icebreak: $color-shape-orange,
   solution: $color-shape-pink,
   balance: $color-shape-purple,
   liar: $color-shape-gold,
 );
+$shape-deck-front-colors: map.merge($shape-deck-colors, (liar: $color-shape-gold-on-light));
 $theme-palette: (
   bg: #f5f1e8,
   text: #242822,
@@ -208,7 +211,7 @@ $theme-palette: (
 .app-shell[data-theme="shape"] {
   @include theme-colors($theme-palette);
   --liar-accent: #{map.get($shape-deck-colors, liar)};
-  @each $deck, $color in $shape-deck-colors {
+  @each $deck, $color in $shape-deck-front-colors {
     .draw-#{$deck} {
       .card-front-symbol {
         color: $color;
