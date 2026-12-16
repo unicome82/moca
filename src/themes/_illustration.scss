@@ -27,7 +27,7 @@ $theme-palette: (
   .card-back {
     background-image: var(--theme-illustration-image);
     background-position: center;
-    background-size: auto;
+    background-size: cover;
     background-repeat: no-repeat;
     &::after {
       content: "";
@@ -83,7 +83,7 @@ $theme-palette: (
       overflow: hidden;
       padding: clamp($space-6, 6vw, 72px);
       background-position: center;
-      background-size: auto;
+      background-size: cover;
       background-repeat: no-repeat;
       color: $color-bg-card;
       box-shadow: 0 18px 50px $color-black10;
