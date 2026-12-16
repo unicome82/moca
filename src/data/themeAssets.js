@@ -58,6 +58,5 @@ export const themeImageAssets = {
     "illustration-07.webp",
     "illustration-08.webp",
     "illustration-09.webp",
-    "illustration-10.webp",
   ],
 };

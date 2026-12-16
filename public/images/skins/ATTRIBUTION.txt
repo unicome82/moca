@@ -1,19 +1,6 @@
 MOCA skin assets
 
-Illustrations use the Pixabay Content License: https://pixabay.com/service/license-summary/
-
 Photo backgrounds (photo-01 to photo-08): generated with AI for MOCA.
 Scenery backgrounds (scenery-01 to scenery-10): generated with AI for MOCA.
 Cutout backgrounds (cutout-01 to cutout-10): generated with AI for MOCA.
-
-Illustration backgrounds:
-illustration-01.webp | https://pixabay.com/illustrations/boho-art-sunset-mountains-sunrise-6654957/
-illustration-02.webp | https://pixabay.com/vectors/heart-graphic-ornament-abstract-8564951/
-illustration-03.webp | https://pixabay.com/vectors/shapes-pattern-abstract-art-8289322/
-illustration-04.webp | https://pixabay.com/illustrations/background-abstract-wallpaper-7262213/
-illustration-05.webp | https://pixabay.com/illustrations/element-shape-blobs-aesthetic-7363837/
-illustration-06.webp | https://pixabay.com/illustrations/flowers-pattern-graphic-design-9474432/
-illustration-07.webp | https://pixabay.com/vectors/flowers-graphic-ornament-plant-8564949/
-illustration-08.webp | https://pixabay.com/vectors/flowers-pattern-seamless-summer-9133746/
-illustration-09.webp | https://pixabay.com/illustrations/gradient-abstract-background-blur-9941006/
-illustration-10.webp | https://pixabay.com/illustrations/landscape-spring-nature-sunrise-10149106/
+Illustration backgrounds (illustration-01 to illustration-09): generated with AI for MOCA.
