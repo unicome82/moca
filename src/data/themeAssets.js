@@ -34,7 +34,6 @@ export const themeImageAssets = {
     "scenery-07.webp",
     "scenery-08.webp",
     "scenery-09.webp",
-    "scenery-10.webp",
   ],
   cutout: [
     "cutout-01.webp",
