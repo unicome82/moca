@@ -48,6 +48,15 @@ export const themeImageAssets = {
     "cutout-09.webp",
     "cutout-10.webp",
   ],
-  // Waiting for new illustrations; the theme stays hidden until then.
-  illustration: [],
+  illustration: [
+    "illustration-01.webp",
+    "illustration-02.webp",
+    "illustration-03.webp",
+    "illustration-04.webp",
+    "illustration-05.webp",
+    "illustration-06.webp",
+    "illustration-07.webp",
+    "illustration-08.webp",
+    "illustration-09.webp",
+  ],
 };

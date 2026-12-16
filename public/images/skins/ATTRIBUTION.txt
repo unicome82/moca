@@ -3,3 +3,4 @@ MOCA skin assets
 Photo backgrounds (photo-01 to photo-09): generated with AI for MOCA.
 Scenery backgrounds (scenery-01 to scenery-09): oil-paint style, generated with AI for MOCA.
 Cutout backgrounds (cutout-01 to cutout-10): generated with AI for MOCA.
+Illustration backgrounds (illustration-01 to illustration-09): naive-art colored-pencil style, generated with AI for MOCA.
