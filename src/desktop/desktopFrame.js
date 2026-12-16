@@ -39,26 +39,25 @@ export const mirrorUrlToParent = () => {
 export function mountDesktopFrame() {
   const style = document.createElement("style");
   style.textContent = `
-    html, body { margin: 0; height: 100%; background: #0b0b0c; overflow: hidden; }
+    html, body { margin: 0; height: 100%; background: var(--app-surface, #f8f7f3); overflow: hidden; }
     #root { display: none; }
     .desktop-frame {
       position: fixed; inset: 0;
       display: flex; align-items: center; justify-content: center;
       padding: 24px;
-      background: radial-gradient(ellipse at center, rgba(255,255,255,0.06), rgba(0,0,0,0) 60%), #0b0b0c;
+      background: rgba(0, 0, 0, 0.4);
     }
     .desktop-frame iframe {
       display: block;
       width: ${FRAME_WIDTH}px;
       height: min(${FRAME_HEIGHT}px, calc(100vh - 48px));
       border: 0;
-      border-radius: 44px;
+      border-radius: 22px;
       background: #f8f7f3;
       box-shadow: 0 0 0 1px rgba(255,255,255,0.08), 0 30px 80px rgba(0,0,0,0.6);
     }
   `;
   document.head.appendChild(style);
-  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", "#0b0b0c");
 
   const wrap = document.createElement("div");
   wrap.className = "desktop-frame";
@@ -67,4 +66,16 @@ export function mountDesktopFrame() {
   frame.src = window.location.href;
   wrap.appendChild(frame);
   document.body.appendChild(wrap);
+
+  // Behind the 40% black overlay, show the app's own page color.
+  frame.addEventListener("load", () => {
+    const root = frame.contentDocument?.documentElement;
+    if (!root) return;
+    const sync = () => {
+      const color = root.style.backgroundColor;
+      if (color) document.documentElement.style.setProperty("--app-surface", color);
+    };
+    sync();
+    new MutationObserver(sync).observe(root, { attributes: true, attributeFilter: ["style"] });
+  });
 }
