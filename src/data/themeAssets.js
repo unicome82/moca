@@ -23,6 +23,7 @@ export const themeImageAssets = {
     "photo-06.webp",
     "photo-07.webp",
     "photo-08.webp",
+    "photo-09.webp",
   ],
   scenery: [
     "scenery-01.webp",
@@ -47,15 +48,6 @@ export const themeImageAssets = {
     "cutout-09.webp",
     "cutout-10.webp",
   ],
-  illustration: [
-    "illustration-01.webp",
-    "illustration-02.webp",
-    "illustration-03.webp",
-    "illustration-04.webp",
-    "illustration-05.webp",
-    "illustration-06.webp",
-    "illustration-07.webp",
-    "illustration-08.webp",
-    "illustration-09.webp",
-  ],
+  // Waiting for new illustrations; the theme stays hidden until then.
+  illustration: [],
 };
