@@ -3,17 +3,16 @@ export const patternDeckColors = { ice: 0, solution: 2, balance: 3, liar: 4 };
 
 export const themeImageAssets = {
   pattern: [
-    "bamboo.svg",
-    "boxes.svg",
-    "charlie-brown.svg",
-    "dots.svg",
-    "four-point-stars.svg",
-    "hexagons.svg",
-    "hideout.svg",
-    "moroccan.svg",
-    "plus.svg",
-    "rain.svg",
-    "yyy.svg",
+    "chevron.svg",
+    "rings.svg",
+    "diamonds.svg",
+    "triangles.svg",
+    "waves.svg",
+    "arcs.svg",
+    "crosses.svg",
+    "half-moons.svg",
+    "stripes.svg",
+    "grid-dots.svg",
   ],
   photo: [
     "photo-01.webp",

@@ -75,8 +75,8 @@ $theme-palette: (
       z-index: -1;
       background: var(--pattern-ink);
       opacity: 0.065;
-      -webkit-mask: var(--theme-pattern-image) repeat 0 0 / 64px;
-      mask: var(--theme-pattern-image) repeat 0 0 / 64px;
+      -webkit-mask: var(--theme-pattern-image) repeat 0 0 / 40px;
+      mask: var(--theme-pattern-image) repeat 0 0 / 40px;
       pointer-events: none;
     }
   }

@@ -20,7 +20,7 @@ npm run local
 - `src/utils/`: 브라우저 저장소와 카드 이력 처리
 - `src/styles/styles.scss`: SCSS 진입점
 - `src/styles/_*.scss`: 공통 요소와 화면별 스타일 부분 파일
-- `public/images/heropatterns/`: 카드 패턴 SVG 및 라이선스 안내
+- `public/images/patterns/`: 카드 패턴 SVG (40×40 이음새 없는 타일, 자체 제작)
 
 ## 폰트
 

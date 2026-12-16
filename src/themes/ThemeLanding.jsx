@@ -405,7 +405,7 @@ export default function ThemeLanding({
               theme === "pattern"
                 ? {
                     ...variations[index],
-                    "--theme-pattern-image": assetUrl(`images/heropatterns/${cardPatterns[index]}`),
+                    "--theme-pattern-image": assetUrl(`images/patterns/${cardPatterns[index]}`),
                   }
                 : variations[index]
             }

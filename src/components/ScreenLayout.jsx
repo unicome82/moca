@@ -274,7 +274,7 @@ export default function ScreenLayout({
       className="app-shell"
       data-theme={theme}
       style={{
-        "--theme-pattern-image": assetUrl(`images/heropatterns/${themeImages.pattern}`),
+        "--theme-pattern-image": assetUrl(`images/patterns/${themeImages.pattern}`),
         "--theme-photo-image": assetUrl(`images/skins/${themeImages.photo}`),
         "--theme-illustration-image": assetUrl(`images/skins/${themeImages.illustration}`),
         "--theme-scenery-image": assetUrl(`images/skins/${themeImages.scenery}`),
