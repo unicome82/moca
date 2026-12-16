@@ -23,9 +23,6 @@ export const themeImageAssets = {
     "photo-06.webp",
     "photo-07.webp",
     "photo-08.webp",
-    "photo-09.webp",
-    "photo-10.webp",
-    "photo-11.webp",
   ],
   scenery: [
     "scenery-01.webp",
