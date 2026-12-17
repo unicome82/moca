@@ -60,7 +60,7 @@
 }
 
 // While the intro collapses into the header strip, everything but the logo fades out.
-// A padded intro (e.g. Retro) still spans the full width as the pinned header.
+// A padded intro still spans the full width as the pinned header.
 .theme-landing.is-intro-pinned .intro {
   box-shadow: 0 0 0 100vmax var(--pin-surface, transparent) !important;
   clip-path: inset(0 -100vmax);
@@ -81,9 +81,6 @@
   .theme-landing[data-theme="#{$theme}"] .intro {
     border-top-color: $color-black50;
   }
-}
-.theme-landing[data-theme="prism"] .visual {
-  border-top: env(safe-area-inset-top) solid transparent;
 }
 
 .theme-landing {

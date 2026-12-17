@@ -33,9 +33,7 @@
     "subtitleLine1": "自分だけの好みから、みんなの話まで。",
     "subtitleLine2": "いつもの毎日に、新しい楽しさを。",
     "expandCards": "カードを広げる",
-    "openDeck": "{{title}}を開く",
-    "catalogTitle": "MOCA カードコレクション",
-    "catalogCount": "{{count}}つのデッキ"
+    "openDeck": "{{title}}を開く"
   },
   "draw": {
     "loadErrorTitle": "カードを読み込めませんでした。",

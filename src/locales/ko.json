@@ -33,9 +33,7 @@
     "subtitleLine1": "혼자만의 취향부터 우리 사이의 이야기까지",
     "subtitleLine2": "익숙한 하루에 새로운 재미를 더해보세요.",
     "expandCards": "카드 펼쳐 보기",
-    "openDeck": "{{title}} 열기",
-    "catalogTitle": "MOCA 카드 모음",
-    "catalogCount": "{{count}}개의 카드덱"
+    "openDeck": "{{title}} 열기"
   },
   "draw": {
     "loadErrorTitle": "카드를 불러오지 못했어요.",

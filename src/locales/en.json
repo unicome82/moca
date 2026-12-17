@@ -33,10 +33,7 @@
     "subtitleLine1": "From your own interests to the stories we share.",
     "subtitleLine2": "Bring something new to your everyday.",
     "expandCards": "Open the cards",
-    "openDeck": "Open {{title}}",
-    "catalogTitle": "MOCA Collection",
-    "catalogCount_one": "{{count}} deck",
-    "catalogCount_other": "{{count}} decks"
+    "openDeck": "Open {{title}}"
   },
   "draw": {
     "loadErrorTitle": "Couldn't load this card.",

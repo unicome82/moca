@@ -33,9 +33,7 @@
     "subtitleLine1": "從一個人的喜好，到我們之間的故事。",
     "subtitleLine2": "為熟悉的日常，加一點新的樂趣。",
     "expandCards": "展開卡片",
-    "openDeck": "打開{{title}}",
-    "catalogTitle": "MOCA 卡片集",
-    "catalogCount": "{{count}} 副卡"
+    "openDeck": "打開{{title}}"
   },
   "draw": {
     "loadErrorTitle": "無法載入這張卡片。",

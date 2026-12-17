@@ -20,13 +20,8 @@ export const liarStages = [
 
 export const themeOptions = [
   { id: "shape", label: "Shape", icon: "category" },
-  { id: "prism", label: "Prism", icon: "diamond" },
-  { id: "folio", label: "Folio", icon: "auto_stories" },
-  { id: "retro", label: "Retro", icon: "videogame_asset" },
-  { id: "pattern", label: "Pattern", icon: "grid_4x4" },
-  { id: "photo", label: "Photo", icon: "landscape" },
+  { id: "photo", label: "Photo", icon: "photo_camera" },
   { id: "illustration", label: "Illust", icon: "brush" },
-  { id: "press", label: "Press", icon: "newspaper" },
   { id: "scenery", label: "Scenery", icon: "landscape" },
   { id: "cutout", label: "Cutout", icon: "content_cut" },
 ];
