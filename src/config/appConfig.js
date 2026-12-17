@@ -52,7 +52,7 @@ export const autoDetectLocales = ["ko"];
 // Themes a user can get. The others stay in the code for later skins; with
 // only one theme the settings hide the theme picker, and a saved theme that
 // is not listed here falls back to the default.
-export const enabledThemes = ["shape"];
+export const enabledThemes = themeOptions.map(({ id }) => id);
 export const pickableThemeOptions = themeOptions.filter(({ id }) => enabledThemes.includes(id));
 export const themes = pickableThemeOptions.map(({ id }) => id);
 
