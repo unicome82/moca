@@ -1,4 +1,5 @@
 import React from 'react';
+import { mountDesktopFrame, shouldUseDesktopFrame } from './desktop/desktopFrame.js';
 import { createRoot } from 'react-dom/client';
 import App from './App.jsx';
 import './i18n/index.js';
@@ -26,8 +27,13 @@ if (isStandalone) {
   window.addEventListener('orientationchange', syncAppHeight);
 }
 
-migrateLegacyCardHistory();
+if (shouldUseDesktopFrame()) {
+  // Desktop: the app runs at phone size in a frame; this page is only the backdrop.
+  mountDesktopFrame();
+} else {
+  migrateLegacyCardHistory();
 
-createRoot(document.getElementById('root')).render(
-  <React.StrictMode><App /></React.StrictMode>,
-);
+  createRoot(document.getElementById('root')).render(
+    <React.StrictMode><App /></React.StrictMode>,
+  );
+}
